@@ -2,7 +2,7 @@
 
 Internationally, the key question that is likely to come up when one is sending or receiving a parcel is: How soon will the parcel take to reach its destination? The answer is based on many factors, such as the country of origin, the destination, the carrier, the type of service, and possible customs delays. 
 
-## Let's look into all this information so that you can be enlightened on what to expect during an international shipping process and How long does international shipping take.
+## Let's look into all this information so that you can be enlightened on what to expect during an international shipping process and [How long does international shipping take](https://www.couriersandfreight.com.au/international-shipping).
 
 ### ## Factors That Affect International Shipping Times
 Before discussing country- or region-specific estimates, we should consider some of the common factors that affect the length of time international shipping may take:
