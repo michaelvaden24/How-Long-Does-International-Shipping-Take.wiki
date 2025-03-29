@@ -8,7 +8,7 @@ Internationally, the key question that is likely to come up when one is sending 
 Before discussing country- or region-specific estimates, we should consider some of the common factors that affect the length of time international shipping may take:
 
 ### 1. The Shipping Carrier and Service Type
-Different shipping carriers use various services for transporting goods, including  [https://www.easyship.com/blog/economy-shipping-101](economy shipping) and express delivery. Generally, the higher the speed, the higher the cost.
+Different shipping carriers use various services for transporting goods, including  [economy shipping](https://www.easyship.com/blog/economy-shipping-101) and express delivery. Generally, the higher the speed, the higher the cost.
 
 ### 2. Distance Between Countries
 Naturally, the farther the package has to travel, the longer the transit time. Shipping from Australia to New Zealand is much faster than shipping from Australia to the U.S. or Europe.
